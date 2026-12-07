@@ -7,7 +7,7 @@ import os
 
 EXCUSE = (
     "The Redis cache didn't expire, it unionised, held a vote, and decided "
-    "my deploy was the problem, so it served yesterday's data out of spite."
+    "my deploy was the problem, so it kept serving yesterday's data out of spite."
 )
 
 
